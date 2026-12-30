@@ -1,5 +1,9 @@
 # friGame
 
+## Deprecated
+
+friGame version 2 is deprecated in favour of frigame3 (https://github.com/bugnano/frigame3)
+
 friGame is a game development library in JavaScript written by Franco Bugnano. It allows creating 2D games that run in any modern web browser
 without having to rely on external plugins such as [Flash](http://www.adobe.com/go/getflashplayer).
 

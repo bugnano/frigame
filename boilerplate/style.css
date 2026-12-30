@@ -1,0 +1,45 @@
+html, body {
+	position: relative;
+	margin: 0;
+	padding: 0;
+}
+
+#playground {
+	position: relative;
+	width: 600px;
+	height: 300px;
+	background: black;
+	color: white;
+}
+
+#welcomeScreen {
+	position: absolute;
+	width: 600px;
+	height: 300px;
+}
+
+#loadingBarB {
+	position: relative;
+	top: 120px;
+	width: 400px;
+	height: 15px;
+	margin-left: auto;
+	margin-right: auto;
+	background: none;
+	border: thin solid #660000;
+}
+
+#loadingBar {
+	position: absolute;
+	width: 0;
+	height: 15px;
+	background: red;
+}
+
+#startbutton {
+	position: relative;
+	top: 140px;
+	text-align: center;
+	cursor: pointer;
+}
+
